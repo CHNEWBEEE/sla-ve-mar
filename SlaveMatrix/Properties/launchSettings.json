@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "SlaveMatrix": {
+      "commandName": "Project",
+      "workingDirectory": "$(SolutionDir)\\game_folder"
+    }
+  }
+}
